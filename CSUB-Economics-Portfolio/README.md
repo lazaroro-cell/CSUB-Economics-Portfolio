@@ -27,9 +27,9 @@ CSUB-Economics-Portfolio/
 **Key Files:**
 - `migration-analysis.ipynb` - Python analysis of migration trends
 - `kern-county-migration.xlsx` - Cleaned dataset
-- `research-poster.pdf` - Conference poster presentation
+- `research-poster.pdf` - Co-authored research poster
 
-### Oil Production and Tax Revenue Study
+### Oil Production and Tax Revenue Analysis
 **Tools:** Excel (correlation analysis, data visualization)  
 **Description:** Investigated the relationship between oil production levels and state tax revenue using panel data. Conducted extensive literature review and preliminary correlation analysis.
 
@@ -73,7 +73,7 @@ Excel-based econometric and statistical projects:
 Spatial analysis and cartographic visualization projects:
 
 - **`us-election-2008.pdf`** - Electoral data visualization showing voting patterns
-- **`us-poverty-map.pdf`** - County-level poverty rate mapping
+- **`us-poverty-map.pdf`** - State-level poverty rate mapping
 - **`hiv-prevalence-map.pdf`** - Public health data visualization
 - **`final-map-project.pdf`** - Comprehensive spatial analysis project
 
@@ -86,8 +86,8 @@ Spatial analysis and cartographic visualization projects:
 - **Programming:** Python (pandas, numpy, matplotlib, scipy)
 - **Statistical Analysis:** Regression (linear, multivariate, time series), correlation analysis, hypothesis testing
 - **Data Visualization:** Excel charts, Python plots, GIS maps
-- **Tools:** Jupyter Notebook, Microsoft Excel (advanced), ArcGIS
-- **Data Management:** Cleaning, organizing, and validating large datasets (10,000+ observations)
+- **Tools:** Google Colab, Microsoft Excel (advanced), ArcGIS
+- **Data Management:** Cleaning, organizing, and validating datasets of 10,000+ observations
 
 ---
 
